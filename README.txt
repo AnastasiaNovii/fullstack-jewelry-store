@@ -9,5 +9,5 @@ Frontend: HTML5, CSS3, JavaScript, Responsive Design
 Backend: PHP, MySQL Database
 Features: User authentication, shopping cart, favorites, reviews, filtering, admin panel, order management
 ## Developer
-GitHub: @AnastasiaNovii
+GitHub: https://github.com/AnastasiaNovii
 Email: anastasianovilkova04@gmail.com
